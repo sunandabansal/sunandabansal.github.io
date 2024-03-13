@@ -38,7 +38,7 @@ _Computational Linguistics Lab at Concordia (CLaC) (Sep. 2017 – Apr. 2019)_
 - Feature Engineering with Computational Linguistics – Applied computational linguistics to engineer statistical-linguistic features like based on analysis of dependency parse trees and constituents, enriching Machine Learning models for sophisticated text analysis.
 - Development and Integration – Streamlined development and integrated various linguistic analysis tools in the lab’s text analysis software (GATE) for direct use in processing pipelines.
 
-Skills/Technologies: Emotion Analysis, Document Classification, Topic Modelling, LDA, LSA, Doc2Vec, BERTopic, Word Embeddings, Document Embeddings, Word2Vec, GloVe.
+**Skills/Technologies:** Emotion Analysis, Document Classification, Topic Modelling, LDA, LSA, Doc2Vec, BERTopic, Word Embeddings, Document Embeddings, Word2Vec, GloVe.
 
 **TEACHING ASSISTANT,** _2 years_   
 _Concordia University (Sep. 2017 – Apr. 2019)_  
@@ -47,7 +47,7 @@ Tutored Discrete Mathematics, Artificial Intelligence, Intelligent Systems, and 
 **FOUNDING ENGINEER / DIGITAL DESIGN ARCHITECT,** _2 years_  
 _Poplify / Intuzion Technologies (Jan. 2013 – Nov. 2014)_  
 Led digital design development including graphic and web development, specializing in front-end web development for e-commerce applications and content management systems.  
-Skills/Technologies: HTML, CSS, SCSS, jQuery, JavaScript, CMS, Ruby, Ruby on Rails, PHP, PHP Codeigniter.
+**Skills/Technologies:** HTML, CSS, SCSS, jQuery, JavaScript, CMS, Ruby, Ruby on Rails, PHP, PHP Codeigniter.
 
 ---
 

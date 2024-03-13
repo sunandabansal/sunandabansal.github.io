@@ -8,7 +8,7 @@ Natural Language Processing Specialist
 **GitHub**: [github.com/sunandabansal](https://github.com/sunandabansal)  
 **LinkedIn**: [linkedin.com/in/sunandabansal](https://www.linkedin.com/in/sunandabansal/)  
 
-**Contact me** - [Google form](https://forms.gle/o1jCe7SVFcR4gE1J8)
+**Contact me**: [Google form](https://forms.gle/o1jCe7SVFcR4gE1J8)
 
 ---
 
@@ -44,20 +44,20 @@ _Computational Linguistics Lab at Concordia (CLaC) (Sep. 2017 – Apr. 2019)_
 **TEACHING ASSISTANT,** _2 years_   
 _Concordia University (Sep. 2017 – Apr. 2019)_  
 - Tutored Discrete Mathematics, Artificial Intelligence, Intelligent Systems, and Information Retrieval.  
-- _Engaging Tutorial Sessions_: Provided valuable individual and group assistance, fostering a collaborative learning environment.
-- _Lectures and Lab Demonstrations_: Tutored sessions and demonstrated labs, evaluated assignments and projects.
-- _Course Enhancement Contributions_: Prepared specialized exercises on Natural Language Processing (NLP) for the Artificial Intelligence class, enhancing the curriculum.
-- _Effective Class Management_: Managed and taught up to 3 classes each term, demonstrating organizational skills and the ability to handle multiple responsibilities.
-- _Collaborative Decision-Making_: Assisted professors with decision-making processes, actively contributing to the improvement of course structures and strategies.  
+- _Engaging Tutorial Sessions_ - Provided valuable individual and group assistance, fostering a collaborative learning environment.
+- _Lectures and Lab Demonstrations_ - Tutored sessions and demonstrated labs, evaluated assignments and projects.
+- _Course Enhancement Contributions_ - Prepared specialized exercises on Natural Language Processing (NLP) for the Artificial Intelligence class, enhancing the curriculum.
+- _Effective Class Management_ - Managed and taught up to 3 classes each term, demonstrating organizational skills and the ability to handle multiple responsibilities.
+- _Collaborative Decision-Making_ - Assisted professors with decision-making processes, actively contributing to the improvement of course structures and strategies.  
 
 **FOUNDING ENGINEER / DIGITAL DESIGN ARCHITECT,** _2 years_  
 _Poplify / Intuzion Technologies (Jan. 2013 – Nov. 2014)_  
-- _Graphic and Web Development_: Proficient in Graphics Development, Print and Web Design, and Branding, demonstrating a strong aesthetic sense and technical proficiency.
-- _Frontend Web Development Specialist_: Specialized in front-end web development, focusing on E-commerce Web Apps and Content Management Systems, ensuring optimal user experiences.
-- _International Recognition_: Competed against international brand designers and won an international competition for logo design of a personal trainer's brand. Also recognized in the top 3 of several logo design competitions for various brands and organizations. 
-- _Versatile Designer_: Demonstrated expertise in a variety of industries, from luxury restaurants to e-commerce platforms, combining creativity and technical skills.
-- _Team Collaboration_: Worked seamlessly with international teams, providing design solutions while ensuring consistency and effective communication.
-- _Problem Solver_: Successfully addressed challenges in tight deadlines, new frameworks, and diverse design requirements, showcasing adaptability and resilience.
+- _Graphic and Web Development_ - Proficient in Graphics Development, Print and Web Design, and Branding, demonstrating a strong aesthetic sense and technical proficiency.
+- _Frontend Web Development Specialist_ - Specialized in front-end web development, focusing on E-commerce Web Apps and Content Management Systems, ensuring optimal user experiences.
+- _International Recognition_ - Competed against international brand designers and won an international competition for logo design of a personal trainer's brand. Also recognized in the top 3 of several logo design competitions for various brands and organizations. 
+- _Versatile Designer_ - Demonstrated expertise in a variety of industries, from luxury restaurants to e-commerce platforms, combining creativity and technical skills.
+- _Team Collaboration_ - Worked seamlessly with international teams, providing design solutions while ensuring consistency and effective communication.
+- _Problem Solver_ - Successfully addressed challenges in tight deadlines, new frameworks, and diverse design requirements, showcasing adaptability and resilience.
 
   **Skills/Technologies:** HTML, CSS, SCSS, jQuery, JavaScript, CMS, Ruby, Ruby on Rails, PHP, PHP Codeigniter.
 

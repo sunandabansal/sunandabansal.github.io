@@ -43,12 +43,12 @@ _Computational Linguistics Lab at Concordia (CLaC) (Sep. 2017 – Apr. 2019)_
 
 **TEACHING ASSISTANT,** _2 years_   
 _Concordia University (Sep. 2017 – Apr. 2019)_  
-- Tutored Discrete Mathematics, Artificial Intelligence, Intelligent Systems, and Information Retrieval.  
+- Tutored Discrete Mathematics, Artificial Intelligence, Intelligent Systems, and Information Retrieval.
 - _Engaging Tutorial Sessions_ - Provided valuable individual and group assistance, fostering a collaborative learning environment.
 - _Lectures and Lab Demonstrations_ - Tutored sessions and demonstrated labs, evaluated assignments and projects.
 - _Course Enhancement Contributions_ - Prepared specialized exercises on Natural Language Processing (NLP) for the Artificial Intelligence class, enhancing the curriculum.
 - _Effective Class Management_ - Managed and taught up to 3 classes each term, demonstrating organizational skills and the ability to handle multiple responsibilities.
-- _Collaborative Decision-Making_ - Assisted professors with decision-making processes, actively contributing to the improvement of course structures and strategies.  
+- _Collaborative Decision-Making_ - Assisted professors with decision-making processes, actively contributing to the improvement of course structures and strategies.
 
 **FOUNDING ENGINEER / DIGITAL DESIGN ARCHITECT,** _2 years_  
 _Poplify / Intuzion Technologies (Jan. 2013 – Nov. 2014)_  

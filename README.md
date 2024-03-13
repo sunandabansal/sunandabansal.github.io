@@ -30,7 +30,7 @@ _Deloitte, Dataperformers (Acquired by Deloitte) (Jun. 2019 – Nov. 2023)_
 - _Product Development and Project Revitalization_ – Conceptualized products and resurrected 5+ internal tools demonstrating expertise in project management, cross-team management, and leadership.
 - _Strategic Leadership_ – Planned enhancements and spearheaded discussions on future steps, fostering collaborative dialogue and delivering value-driven and client-centric solutions.
 
-**Skills/Technologies:** AI, ML, NLP, Text Analysis, Cloud (GCP), Web Dev, UX/UI, Scikit-learn, Gensim, SpaCy, Keras, Docker, Flask, React, Django.
+  **Skills/Technologies:** AI, ML, NLP, Text Analysis, Cloud (GCP), Web Dev, UX/UI, Scikit-learn, Gensim, SpaCy, Keras, Docker, Flask, React, Django.
 
 **RESEARCH ASSISTANT,** _2 years_  
 _Computational Linguistics Lab at Concordia (CLaC) (Sep. 2017 – Apr. 2019)_
@@ -39,7 +39,7 @@ _Computational Linguistics Lab at Concordia (CLaC) (Sep. 2017 – Apr. 2019)_
 - _Feature Engineering with Computational Linguistics_ – Applied computational linguistics to engineer statistical-linguistic features like based on analysis of dependency parse trees and constituents, enriching Machine Learning models for sophisticated text analysis.
 - _Development and Integration_ – Streamlined development and integrated various linguistic analysis tools in the lab’s text analysis software (GATE) for direct use in processing pipelines.
 
-**Skills/Technologies:** Emotion Analysis, Document Classification, Topic Modelling, LDA, LSA, Doc2Vec, BERTopic, Word Embeddings, Document Embeddings, Word2Vec, GloVe.
+  **Skills/Technologies:** Emotion Analysis, Document Classification, Topic Modelling, LDA, LSA, Doc2Vec, BERTopic, Word Embeddings, Document Embeddings, Word2Vec, GloVe.
 
 **TEACHING ASSISTANT,** _2 years_   
 _Concordia University (Sep. 2017 – Apr. 2019)_  
@@ -59,7 +59,7 @@ _Poplify / Intuzion Technologies (Jan. 2013 – Nov. 2014)_
 - _Team Collaboration_: Worked seamlessly with international teams, providing design solutions while ensuring consistency and effective communication.
 - _Problem Solver_: Successfully addressed challenges in tight deadlines, new frameworks, and diverse design requirements, showcasing adaptability and resilience.
 
-**Skills/Technologies:** HTML, CSS, SCSS, jQuery, JavaScript, CMS, Ruby, Ruby on Rails, PHP, PHP Codeigniter.
+  **Skills/Technologies:** HTML, CSS, SCSS, jQuery, JavaScript, CMS, Ruby, Ruby on Rails, PHP, PHP Codeigniter.
 
 ---
 

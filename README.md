@@ -5,7 +5,6 @@ Data Scientist
 Machine Learning Engineer  
 Natural Language Processing Specialist  
 
-**Email**: [sunanda0343@gmail.com](mailto:sunanda0343@gmail.com)  
 **GitHub**: [github.com/sunandabansal](https://github.com/sunandabansal)  
 **LinkedIn**: [linkedin.com/in/sunandabansal](https://www.linkedin.com/in/sunandabansal/)  
 

@@ -14,7 +14,11 @@ if (document.documentElement.lang === 'fr') document.title = 'Sunanda Bansal —
 *{box-sizing:border-box}
 body{margin:0;background:#faf5e9;color:#292520;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;overflow-wrap:break-word}
 main{max-width:980px;padding:40px 32px;margin:0 auto}
-h1{font-size:26px;margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid #dcd3c3}
+h1{font-size:26px;margin:0}
+.resume-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:8px;border-bottom:1px solid #dcd3c3;margin-bottom:12px}
+.contact-icons{display:flex;gap:8px;align-items:center;flex-shrink:0}
+.contact-icons a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px}
+.contact-icons svg{width:22px;height:22px}
 h3{font-size:20px;margin:24px 0 16px}
 p,ul{margin:0 0 16px}
 ul{padding-left:2em}
@@ -22,73 +26,61 @@ li+li{margin-top:5px}
 hr{height:3px;border:0;background:#e4dccd;margin:24px 0}
 a{color:#76502f;text-underline-offset:3px}
 a:hover{color:#372719}
-nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0 22px;font-size:15px}
-.languages{margin-left:auto;display:flex;gap:10px}
 html[lang=en] [lang=fr],html[lang=fr] [lang=en]{display:none}
-html[lang=en] .en,html[lang=fr] .fr{font-weight:700}
 a:focus-visible{outline:2px solid #76502f;outline-offset:4px}
 [id]{scroll-margin-top:20px}
 .skip{position:absolute;top:-100px}
 .skip:focus{position:static}
-@media(max-width:600px){main{padding:24px 18px}nav{gap:8px 14px}.languages{margin-left:0}}
+@media(max-width:600px){main{padding:24px 18px}.resume-header{gap:8px}h1{font-size:24px}.contact-icons{gap:0}.contact-icons a{width:32px;height:36px}}
+@media(max-width:350px){.resume-header{flex-wrap:wrap}}
 @media print{body{background:white;color:black}main{max-width:none;padding:0}nav,.skip{display:none}a{color:inherit}h3{break-after:avoid}}</style>
 </head>
 <body>
 <main id="main">
 <a class="skip" href="#content"><span lang="en">Skip to résumé</span><span lang="fr">Aller au CV</span></a>
-<h1>Sunanda Bansal</h1>
-<h3 id="contact">Contact</h3>
-<p><a href="https://forms.gle/o1jCe7SVFcR4gE1J8"><span lang="en">Contact form</span><span lang="fr">Formulaire de contact</span></a><br>
-<strong>GitHub</strong> · <a href="https://github.com/sunandabansal">github.com/sunandabansal</a><br>
-<strong>LinkedIn</strong> · <a href="https://www.linkedin.com/in/sunandabansal/">linkedin.com/in/sunandabansal</a></p>
-<p><span lang="en">English — native-level proficiency · French — intermediate</span><span lang="fr">Anglais — maîtrise de niveau natif · Français — intermédiaire</span></p>
-
+<header class="resume-header"><h1>Sunanda Bansal</h1><div class="contact-icons" id="contact">
+<a href="https://forms.gle/o1jCe7SVFcR4gE1J8" title="Contact me — Google form" aria-label="Contact me — Google form"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a>
+<a href="https://github.com/sunandabansal" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></a>
+<a href="https://www.linkedin.com/in/sunandabansal/" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2" fill="currentColor"/><path d="M7 10v7m0-10v.1M11 17v-7m0 3c0-4 6-4 6 0v4" stroke="#faf5e9" stroke-width="2" fill="none"/></svg></a>
+</div></header>
 <p><strong lang="en">Project leadership · Process optimization · Training &amp; mentoring</strong><strong lang="fr">Conduite de projets · Optimisation des processus · Formation et mentorat</strong><br>Montréal, Québec</p>
-<nav aria-label="Navigation">
-<a href="#accomplishments-en" lang="en">Accomplishments</a>
-<a href="#accomplishments-fr" lang="fr">Réalisations</a>
-<a href="#experience-en" lang="en">Experience</a><a href="#experience-fr" lang="fr">Expérience</a>
-<a href="#projects-en" lang="en">Projects</a><a href="#projects-fr" lang="fr">Projets</a>
-<a href="#mentoring-en" lang="en">Training &amp; mentoring</a><a href="#mentoring-fr" lang="fr">Formation et mentorat</a>
-<a href="#contact">Contact</a>
-<span class="languages"><a class="en" href="?lang=en" hreflang="en" aria-label="English">EN</a><a class="fr" href="?lang=fr" hreflang="fr" aria-label="Français">FR</a></span>
-</nav>
+
 <div id="content">
 <article lang="en">
 <p><strong>I bring structure, judgment and practical problem-solving to complex work.</strong> My experience spans coordinating delivery, optimizing processes, translating needs into workable solutions, and developing people’s capabilities through training and mentoring. I take responsibility for organizing the work, connecting the people involved and following through on the details that make it succeed.</p>
 <h3 id="accomplishments-en">Accomplishments & competencies</h3>
 <h4>Management, coordination &amp; administration</h4>
 <ul>
-<li>Coordinated business-proposal delivery under tight deadlines, gathering information, following up on colleagues’ contributions, writing sections and bringing drafts into a consistent final format. <em>(Deloitte, 2023)</em></li>
-<li>Planned, conducted and documented more than 14,000 research experiments through to a completed master’s thesis. Organized work across lab computers with logging and recovery systems to keep experiments moving. <em>(Concordia)</em></li>
-<li>Independently staffed community book stalls, handled payments and guided participants. Used claim tokens to coordinate the return of personal belongings during events. <em>(Community events)</em></li>
+<li>Coordinated business-proposal delivery under tight deadlines, gathering information, following up on colleagues’ contributions, writing sections and bringing drafts into a consistent final format. <em>(<a href="#consulting-en">Deloitte, 2023</a>)</em></li>
+<li>Planned, conducted and documented more than 14,000 research experiments through to a completed master’s thesis. Organized work across lab computers with logging and recovery systems to keep experiments moving. <em>(<a href="#research-en">Concordia</a>)</em></li>
+<li>Independently staffed community book stalls, handled payments and guided participants. Used claim tokens to coordinate the return of personal belongings during events. <em>(<a href="#community-en">Community events</a>)</em></li>
 </ul>
 <h4>Process optimization &amp; problem-solving</h4>
 <ul>
-<li>Introduced a testing and correction window before demonstrations, giving the team a defined opportunity to identify and resolve issues before presenting its work. <em>(Dataperformers / Deloitte)</em></li>
-<li>Improved document classification to an F1 score of 0.92 by exploring a TF-IDF approach and tuning model parameters. <em>(Deloitte)</em></li>
-<li>Contributed to a web application designed to optimize warehouse operations, and improved an internal NLP library and its documentation. <em>(Dataperformers / Deloitte)</em></li>
-<li>Troubleshot installations, upgraded laboratory systems and managed remote experiments using Linux, SSH, Git and Bash. <em>(Concordia)</em></li>
+<li>Introduced a testing and correction window before demonstrations, giving the team a defined opportunity to identify and resolve issues before presenting its work. <em>(<a href="#consulting-en">Dataperformers / Deloitte</a>)</em></li>
+<li>Improved document classification to an F1 score of 0.92 by exploring a TF-IDF approach and tuning model parameters. <em>(<a href="#consulting-en">Deloitte</a>)</em></li>
+<li>Contributed to a web application designed to optimize warehouse operations, and improved an internal NLP library and its documentation. <em>(<a href="#consulting-en">Dataperformers / Deloitte</a>)</em></li>
+<li>Troubleshot installations, upgraded laboratory systems and managed remote experiments using Linux, SSH, Git and Bash. <em>(<a href="#research-en">Concordia</a>)</em></li>
 </ul>
 <h4 id="mentoring-en">Training, mentoring &amp; capability development</h4>
 <ul>
-<li>Identified gaps in learners’ understanding and adapted mathematics coaching to three children’s needs. After work on foundational skills and written organization, one learner completed 20 out of 20 algebra exercises correctly in a session. <em>(Private tutoring, India)</em></li>
-<li>Supported a graduate researcher through thesis completion by helping structure her ideas, establish manageable writing targets and prepare her presentation. <em>(Peer mentoring, Concordia)</em></li>
-<li>Led university mathematics and computing tutorials that remained well attended after additional sessions were introduced. Prepared exercises, provided individual feedback and managed up to three groups per term. <em>(Concordia, 2017–2019)</em></li>
-<li>Trained interns in development tools and practical web-development skills while delivering client projects. <em>(Intuzion Technologies)</em></li>
+<li>Identified gaps in learners’ understanding and adapted mathematics coaching to three children’s needs. After work on foundational skills and written organization, one learner completed 20 out of 20 algebra exercises correctly in a session. <em>(<a href="#tutoring-en">Private tutoring, India</a>)</em></li>
+<li>Supported a graduate researcher through thesis completion by helping structure her ideas, establish manageable writing targets and prepare her presentation. <em>(<a href="#tutoring-en">Peer mentoring, Concordia</a>)</em></li>
+<li>Led university mathematics and computing tutorials that remained well attended after additional sessions were introduced. Prepared exercises, provided individual feedback and managed up to three groups per term. <em>(<a href="#training-en">Concordia, 2017–2019</a>)</em></li>
+<li>Trained interns in development tools and practical web-development skills while delivering client projects. <em>(<a href="#development-en">Intuzion Technologies</a>)</em></li>
 </ul>
 <h4>Stakeholder communication &amp; service</h4>
 <ul>
-<li>Connected management, designers and developers to clarify requirements and translated the shared understanding into a Figma prototype used to guide internal development. <em>(Dataperformers, 2019–2021)</em></li>
-<li>Participated in client-facing discussions and facilitated communication between technical and nontechnical teams. <em>(Deloitte / Dataperformers)</em></li>
-<li>Welcomed visitors, explained the visitor experience and led activities at an interactive museum over approximately two years of volunteering. Stepped in to introduce speakers and keep community events moving. <em>(Volunteer work)</em></li>
+<li>Connected management, designers and developers to clarify requirements and translated the shared understanding into a Figma prototype used to guide internal development. <em>(<a href="#consulting-en">Dataperformers, 2019–2021</a>)</em></li>
+<li>Participated in client-facing discussions and facilitated communication between technical and nontechnical teams. <em>(<a href="#consulting-en">Deloitte / Dataperformers</a>)</em></li>
+<li>Welcomed visitors, explained the visitor experience and led activities at an interactive museum over approximately two years of volunteering. Stepped in to introduce speakers and keep community events moving. <em>(<a href="#community-en">Volunteer work</a>)</em></li>
 </ul>
 <h4>Technology, analysis &amp; delivery</h4>
 <ul>
-<li>Delivered more than 15 WordPress projects, including custom themes and plugins, alongside web interfaces and applications. <em>(Intuzion Technologies, 2013–2014)</em></li>
-<li>Analyzed sentiment and emotions across three million Facebook posts and comments. <em>(Dataperformers / Deloitte)</em></li>
-<li>Integrated language models into a Streamlit application deployed on Google Cloud Run, taking the work through to a usable demonstration. <em>(Dataperformers / Deloitte)</em></li>
-<li>Designed logos and brand materials for more than 15 organizations, winning first prize and earning several finalist placements in logo competitions. <em>(Intuzion Technologies)</em></li>
+<li>Delivered more than 15 WordPress projects, including custom themes and plugins, alongside web interfaces and applications. <em>(<a href="#development-en">Intuzion Technologies, 2013–2014</a>)</em></li>
+<li>Analyzed sentiment and emotions across three million Facebook posts and comments. <em>(<a href="#consulting-en">Dataperformers / Deloitte</a>)</em></li>
+<li>Integrated language models into a Streamlit application deployed on Google Cloud Run, taking the work through to a usable demonstration. <em>(<a href="#consulting-en">Dataperformers / Deloitte</a>)</em></li>
+<li>Designed logos and brand materials for more than 15 organizations, winning first prize and earning several finalist placements in logo competitions. <em>(<a href="#development-en">Intuzion Technologies</a>)</em></li>
 </ul>
 <hr>
 <h3 id="projects-en">Currently working on</h3>
@@ -98,7 +90,7 @@ A working timer that helps people begin demanding tasks through short sessions a
 <p>I’m developing practical tools through my independent work at Black Tee, with Little Steps as a working example. Further professional project details are available on <a href="https://www.linkedin.com/in/sunandabansal/">LinkedIn</a>.</p>
 <hr>
 <h3 id="experience-en">Work History</h3>
-<p><strong>CONSULTANT / DATA SCIENTIST</strong><br>
+<p id="consulting-en"><strong>CONSULTANT / DATA SCIENTIST</strong><br>
 <em>Deloitte (2022–2023) · Dataperformers (2019–2021)</em></p>
 <ul><li><em>Coordination and Proposals</em> – Gathered information, coordinated colleagues’ contributions, wrote proposal sections and followed up under tight deadlines. Kept wording and presentation consistent across deliverables.</li>
 <li><em>Requirements and Process Improvement</em> – Worked with management, designers and developers to clarify requirements. Created a Figma prototype to guide internal development and introduced a testing and correction window before demonstrations.</li>
@@ -107,7 +99,7 @@ A working timer that helps people begin demanding tasks through short sessions a
 <li><em>Product Development and Project Revitalization</em> – Conceptualized products and resurrected 5+ internal tools demonstrating expertise in project management, cross-team management, and leadership.</li>
 <li><em>Strategic Leadership</em> – Planned enhancements and spearheaded discussions on future steps, fostering collaborative dialogue and delivering value-driven and client-centric solutions.  </li></ul>
 <p><strong>Skills/Technologies:</strong> ML, NLP, Cloud (GCP), Web Dev, UX/UI, Scikit-learn, Gensim, SpaCy, Keras, Docker, Flask, React, Django.</p>
-<p><strong>RESEARCH ASSISTANT,</strong> <em>2 years</em><br>
+<p id="research-en"><strong>RESEARCH ASSISTANT,</strong> <em>2 years</em><br>
 <em>Computational Linguistics Lab at Concordia (CLaC) (Sep. 2017 – Apr. 2019)</em></p>
 <ul><li><em>Research Planning and Operations</em> – Managed a substantial independent research project, coordinated experiments across lab computers, and maintained logging and recovery systems to track results and restart interrupted work.</li>
 <li><em>Text Document Representation Research</em> - Led pioneering research in text document representation, resulting in the development of Word Cluster based Document Embedding (WcDe), demonstrating its superior performance across diverse topics in over 14,000 experiments.</li>
@@ -115,7 +107,7 @@ A working timer that helps people begin demanding tasks through short sessions a
 <li><em>Feature Engineering with Computational Linguistics</em> – Applied computational linguistics to engineer statistical-linguistic features like based on analysis of dependency parse trees and constituents, enriching Machine Learning models for sophisticated text analysis.</li>
 <li><em>Development and Integration</em> – Streamlined development and integrated various linguistic analysis tools in the lab’s text analysis software (GATE) for direct use in processing pipelines.  </li></ul>
 <p><strong>Skills/Technologies:</strong> Emotion Analysis, Document Classification, Topic Modelling, LDA, LSA, Doc2Vec, BERTopic, Word Embeddings, Document Embeddings, Word2Vec, GloVe.</p>
-<p><strong>TEACHING ASSISTANT,</strong> <em>2 years</em> <br>
+<p id="training-en"><strong>TEACHING ASSISTANT,</strong> <em>2 years</em> <br>
 <em>Concordia University (Sep. 2017 – Apr. 2019)</em></p>
 <ul><li>Tutored Discrete Mathematics, Artificial Intelligence, Intelligent Systems, and Information Retrieval.</li>
 <li><em>Engaging Tutorial Sessions</em> - Provided valuable individual and group assistance, fostering a collaborative learning environment.</li>
@@ -123,7 +115,7 @@ A working timer that helps people begin demanding tasks through short sessions a
 <li><em>Course Enhancement Contributions</em> - Prepared specialized exercises on Natural Language Processing (NLP) for the Artificial Intelligence class, enhancing the curriculum.</li>
 <li><em>Effective Class Management</em> - Managed and taught up to 3 classes each term, demonstrating organizational skills and the ability to handle multiple responsibilities.</li>
 <li><em>Collaborative Decision-Making</em> - Assisted professors with decision-making processes, actively contributing to the improvement of course structures and strategies.  </li></ul>
-<p><strong>FRONT-END DEVELOPER / DIGITAL DESIGNER</strong><br>
+<p id="development-en"><strong>FRONT-END DEVELOPER / DIGITAL DESIGNER</strong><br>
 <em>Poplify / Intuzion Technologies (Jan. 2013 – Nov. 2014)</em></p>
 <ul><li><em>Graphic and Web Development</em> - Proficient in Graphics Development, Print and Web Design, and Branding, demonstrating a strong aesthetic sense and technical proficiency.</li>
 <li><em>Delivery and Mentoring</em> – Delivered more than 15 WordPress projects, including custom themes and plugins, and introduced interns to development tools.</li>
@@ -133,14 +125,16 @@ A working timer that helps people begin demanding tasks through short sessions a
 <li><em>Team Collaboration</em> - Worked seamlessly with international teams, providing design solutions while ensuring consistency and effective communication.</li>
 <li><em>Problem Solver</em> - Successfully addressed challenges in tight deadlines, new frameworks, and diverse design requirements, showcasing adaptability and resilience.</li></ul>
 <p><strong>Skills/Technologies:</strong> HTML, CSS, SCSS, jQuery, JavaScript, CMS, Ruby, Ruby on Rails, PHP, PHP Codeigniter.</p>
+
+<p id="community-en"><strong>VISITOR SERVICE &amp; EVENT COORDINATION</strong><br><em>Volunteer work and community events</em></p><ul><li>Welcomed visitors and led activities at an interactive museum over approximately two years, independently staffed book stalls, processed payments and coordinated the return of personal belongings.</li><li>Introduced speakers and supported the running of community events.</li></ul>
+<p id="tutoring-en"><strong>PRIVATE TUTORING &amp; PEER MENTORING</strong><br><em>Private tutoring in India, intermittently during 2007–2016 · Peer support at Concordia</em></p><ul><li>Adapted coaching to learners’ understanding and organizational needs.</li><li>Supported a graduate peer with structuring her work, making progress on writing and preparing her presentation.</li></ul>
 <hr>
-<span id="teaching-en"></span><hr>
 <h3>Education</h3>
 <p><strong>Master of Computer Science (Thesis),</strong> Concordia University, Montreal <em>(Sep. 2017 – Aug. 2021)</em><br>
 Thesis – <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vector Representation of Documents using Word Clusters</a></p>
 <p><strong>Bachelor of Engineering in Computer Science (Hons.),</strong> Panjab University <em>(Jul. 2009 – Jun. 2013)</em></p>
 <hr>
-<h3>Publication</h3>
+<h3 id="publication-en">Publication</h3>
 <p><strong><a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vector Representation of Documents using Word Clusters</a></strong><br>
 <em>Graduate Thesis · Concordia University · Aug 2021</em>  </p>
 <p>For processing the textual data using statistical methods like Machine Learning (ML), the data often needs to be represented in the form of a vector. With the dawn of the internet, the amount of textual data has exploded, and, partly owing to its size, most of this data is unlabeled. Therefore, often for sorting and analyzing text documents, the documents have to be represented in an unsupervised way, i.e. with no prior knowledge of expected output or labels. Most of the existing unsupervised methodologies do not factor in the similarity between words, and if they do, it can be further improved upon. This thesis discusses Word Cluster based Document Embedding (WcDe) where the documents are represented in terms of clusters of similar words and, compares its performance in representing documents at two levels of topical similarity - general and specific. This thesis shows that WcDe outperforms existing unsupervised representation methodologies at both levels of topical similarity. Furthermore, this thesis analyzes variations of WcDe with respect to its components and discusses the combination of components that consistently performs well across both topical levels. Finally, this thesis analyses the document vector generated by WcDe on two fronts, i.e. whether it captures the similarity of documents within a class, and whether it captures the dissimilarity of documents belonging to different classes. The analysis shows that Word Cluster based Document Embedding is able to encode both aspects of document representation very well and on both of the topical levels.
@@ -150,36 +144,36 @@ Thesis – <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vec
 <h3 id="accomplishments-fr">Réalisations et compétences</h3>
 <h4>Gestion, coordination et administration</h4>
 <ul>
-<li>Coordonné la préparation de propositions commerciales dans des délais serrés, en recueillant les informations, en assurant le suivi des contributions, en rédigeant des sections et en harmonisant les documents. <em>(Deloitte, 2023)</em></li>
-<li>Planifié, réalisé et documenté plus de 14 000 expériences dans le cadre d’un mémoire de maîtrise mené à terme. Organisé les travaux sur plusieurs ordinateurs avec des systèmes de suivi et de reprise des expériences. <em>(Concordia)</em></li>
-<li>Tenu des stands de livres de façon autonome, traité les paiements et orienté les participants. Coordonné la remise d’effets personnels à l’aide de jetons lors d’événements. <em>(Événements communautaires)</em></li>
+<li>Coordonné la préparation de propositions commerciales dans des délais serrés, en recueillant les informations, en assurant le suivi des contributions, en rédigeant des sections et en harmonisant les documents. <em>(<a href="#consulting-fr">Deloitte, 2023</a>)</em></li>
+<li>Planifié, réalisé et documenté plus de 14 000 expériences dans le cadre d’un mémoire de maîtrise mené à terme. Organisé les travaux sur plusieurs ordinateurs avec des systèmes de suivi et de reprise des expériences. <em>(<a href="#research-fr">Concordia</a>)</em></li>
+<li>Tenu des stands de livres de façon autonome, traité les paiements et orienté les participants. Coordonné la remise d’effets personnels à l’aide de jetons lors d’événements. <em>(<a href="#community-fr">Événements communautaires</a>)</em></li>
 </ul>
 <h4>Optimisation des processus et résolution de problèmes</h4>
 <ul>
-<li>Instauré une période de tests et de corrections avant les démonstrations, donnant à l’équipe un cadre pour repérer et résoudre les problèmes avant la présentation. <em>(Dataperformers / Deloitte)</em></li>
-<li>Amélioré la classification de documents jusqu’à un score F1 de 0,92 en explorant une approche TF-IDF et en ajustant les paramètres du modèle. <em>(Deloitte)</em></li>
-<li>Contribué à une application web visant à optimiser les opérations d’entrepôt et amélioré une bibliothèque interne de TAL ainsi que sa documentation. <em>(Dataperformers / Deloitte)</em></li>
-<li>Dépanné des installations, modernisé des systèmes de laboratoire et géré des expériences à distance avec Linux, SSH, Git et Bash. <em>(Concordia)</em></li>
+<li>Instauré une période de tests et de corrections avant les démonstrations, donnant à l’équipe un cadre pour repérer et résoudre les problèmes avant la présentation. <em>(<a href="#consulting-fr">Dataperformers / Deloitte</a>)</em></li>
+<li>Amélioré la classification de documents jusqu’à un score F1 de 0,92 en explorant une approche TF-IDF et en ajustant les paramètres du modèle. <em>(<a href="#consulting-fr">Deloitte</a>)</em></li>
+<li>Contribué à une application web visant à optimiser les opérations d’entrepôt et amélioré une bibliothèque interne de TAL ainsi que sa documentation. <em>(<a href="#consulting-fr">Dataperformers / Deloitte</a>)</em></li>
+<li>Dépanné des installations, modernisé des systèmes de laboratoire et géré des expériences à distance avec Linux, SSH, Git et Bash. <em>(<a href="#research-fr">Concordia</a>)</em></li>
 </ul>
 <h4 id="mentoring-fr">Formation, mentorat et développement des compétences</h4>
 <ul>
-<li>Repéré les lacunes de compréhension et adapté l’accompagnement en mathématiques aux besoins de trois enfants. Après un travail sur les bases et l’organisation écrite, un élève a réussi 20 exercices d’algèbre sur 20 en une séance. <em>(Tutorat privé, Inde)</em></li>
-<li>Accompagné une étudiante de maîtrise jusqu’à la fin de son mémoire en l’aidant à structurer ses idées, à définir des objectifs de rédaction réalisables et à préparer sa présentation. <em>(Mentorat entre pairs, Concordia)</em></li>
-<li>Animé des travaux dirigés universitaires en mathématiques et en informatique, très fréquentés malgré l’ajout de séances. Préparé des exercices, fourni des retours individuels et pris en charge jusqu’à trois groupes par trimestre. <em>(Concordia, 2017–2019)</em></li>
-<li>Formé des stagiaires aux outils de développement et aux compétences pratiques du développement web, parallèlement à la réalisation de projets clients. <em>(Intuzion Technologies)</em></li>
+<li>Repéré les lacunes de compréhension et adapté l’accompagnement en mathématiques aux besoins de trois enfants. Après un travail sur les bases et l’organisation écrite, un élève a réussi 20 exercices d’algèbre sur 20 en une séance. <em>(<a href="#tutoring-fr">Tutorat privé, Inde</a>)</em></li>
+<li>Accompagné une étudiante de maîtrise jusqu’à la fin de son mémoire en l’aidant à structurer ses idées, à définir des objectifs de rédaction réalisables et à préparer sa présentation. <em>(<a href="#tutoring-fr">Mentorat entre pairs, Concordia</a>)</em></li>
+<li>Animé des travaux dirigés universitaires en mathématiques et en informatique, très fréquentés malgré l’ajout de séances. Préparé des exercices, fourni des retours individuels et pris en charge jusqu’à trois groupes par trimestre. <em>(<a href="#training-fr">Concordia, 2017–2019</a>)</em></li>
+<li>Formé des stagiaires aux outils de développement et aux compétences pratiques du développement web, parallèlement à la réalisation de projets clients. <em>(<a href="#development-fr">Intuzion Technologies</a>)</em></li>
 </ul>
 <h4>Communication et service</h4>
 <ul>
-<li>Fait le lien entre la direction, les designers et les développeurs pour clarifier les besoins, puis traduit cette compréhension commune en une maquette Figma utilisée pour guider le développement interne. <em>(Dataperformers, 2019–2021)</em></li>
-<li>Participé aux échanges avec les clients et facilité la communication entre les équipes techniques et non techniques. <em>(Deloitte / Dataperformers)</em></li>
-<li>Accueilli des visiteurs, expliqué le déroulement des visites et animé des activités dans un musée interactif pendant environ deux ans de bénévolat. Pris le relais pour présenter des intervenants et assurer le déroulement d’événements communautaires. <em>(Bénévolat)</em></li>
+<li>Fait le lien entre la direction, les designers et les développeurs pour clarifier les besoins, puis traduit cette compréhension commune en une maquette Figma utilisée pour guider le développement interne. <em>(<a href="#consulting-fr">Dataperformers, 2019–2021</a>)</em></li>
+<li>Participé aux échanges avec les clients et facilité la communication entre les équipes techniques et non techniques. <em>(<a href="#consulting-fr">Deloitte / Dataperformers</a>)</em></li>
+<li>Accueilli des visiteurs, expliqué le déroulement des visites et animé des activités dans un musée interactif pendant environ deux ans de bénévolat. Pris le relais pour présenter des intervenants et assurer le déroulement d’événements communautaires. <em>(<a href="#community-fr">Bénévolat</a>)</em></li>
 </ul>
 <h4>Technologies, analyse et réalisation</h4>
 <ul>
-<li>Livré plus de 15 projets WordPress, dont des thèmes et des extensions sur mesure, ainsi que des interfaces et des applications web. <em>(Intuzion Technologies, 2013–2014)</em></li>
-<li>Analysé les sentiments et les émotions dans trois millions de publications et commentaires Facebook. <em>(Dataperformers / Deloitte)</em></li>
-<li>Intégré des modèles de langage dans une application Streamlit déployée sur Google Cloud Run pour aboutir à une démonstration utilisable. <em>(Dataperformers / Deloitte)</em></li>
-<li>Conçu des logos et des supports d’identité visuelle pour plus de 15 organisations, avec un premier prix et plusieurs places de finaliste à des concours de logos. <em>(Intuzion Technologies)</em></li>
+<li>Livré plus de 15 projets WordPress, dont des thèmes et des extensions sur mesure, ainsi que des interfaces et des applications web. <em>(<a href="#development-fr">Intuzion Technologies, 2013–2014</a>)</em></li>
+<li>Analysé les sentiments et les émotions dans trois millions de publications et commentaires Facebook. <em>(<a href="#consulting-fr">Dataperformers / Deloitte</a>)</em></li>
+<li>Intégré des modèles de langage dans une application Streamlit déployée sur Google Cloud Run pour aboutir à une démonstration utilisable. <em>(<a href="#consulting-fr">Dataperformers / Deloitte</a>)</em></li>
+<li>Conçu des logos et des supports d’identité visuelle pour plus de 15 organisations, avec un premier prix et plusieurs places de finaliste à des concours de logos. <em>(<a href="#development-fr">Intuzion Technologies</a>)</em></li>
 </ul>
 <hr>
 <h3 id="projects-fr">Projets en cours</h3>
@@ -187,7 +181,7 @@ Thesis – <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vec
 <p>Je développe des outils pratiques dans le cadre de mes projets indépendants chez Black Tee, dont Little Steps constitue un exemple fonctionnel. D’autres projets professionnels sont présentés sur <a href="https://www.linkedin.com/in/sunandabansal/">LinkedIn</a>.</p>
 <hr>
 <h3 id="experience-fr">Expérience professionnelle</h3>
-<p><strong>CONSULTANTE / SCIENTIFIQUE DE DONNÉES</strong><br><em>Deloitte (2022–2023) · Dataperformers (2019–2021)</em></p>
+<p id="consulting-fr"><strong>CONSULTANTE / SCIENTIFIQUE DE DONNÉES</strong><br><em>Deloitte (2022–2023) · Dataperformers (2019–2021)</em></p>
 <ul>
 <li><em>Coordination et propositions commerciales</em> – Recueilli les informations nécessaires, coordonné les contributions de collègues, rédigé des sections de propositions et assuré les suivis dans des délais serrés. Harmonisé le contenu et la présentation des livrables.</li>
 <li><em>Besoins et amélioration des processus</em> – Collaboré avec la direction, les designers et les développeurs pour clarifier les besoins. Créé une maquette Figma pour guider le développement interne et instauré une période de tests et de corrections avant les démonstrations.</li>
@@ -197,7 +191,7 @@ Thesis – <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vec
 <li><em>Orientation des projets</em> – Planifié des améliorations et animé des discussions sur les prochaines étapes en tenant compte des besoins des clients.</li>
 </ul>
 <p><strong>Compétences et technologies</strong> · Apprentissage automatique, TAL, GCP, développement web, UX/UI, Scikit-learn, Gensim, SpaCy, Keras, Docker, Flask, React, Django.</p>
-<p><strong>ASSISTANTE DE RECHERCHE</strong><br><em>Laboratoire de linguistique informatique de Concordia (CLaC), septembre 2017 – avril 2019</em></p>
+<p id="research-fr"><strong>ASSISTANTE DE RECHERCHE</strong><br><em>Laboratoire de linguistique informatique de Concordia (CLaC), septembre 2017 – avril 2019</em></p>
 <ul>
 <li><em>Planification et organisation de la recherche</em> – Mené un important projet de recherche autonome, coordonné des expériences sur plusieurs ordinateurs du laboratoire et mis en place le suivi des résultats et la reprise des travaux interrompus.</li>
 <li><em>Représentation de documents</em> – Développé la méthode Word Cluster based Document Embedding (WcDe) et évalué ses performances sur divers sujets au moyen de plus de 14 000 expériences.</li>
@@ -206,7 +200,7 @@ Thesis – <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vec
 <li><em>Développement et intégration</em> – Amélioré et intégré des outils d’analyse linguistique dans GATE pour les rendre directement utilisables dans les chaînes de traitement du laboratoire.</li>
 </ul>
 <p><strong>Compétences et technologies</strong> · Analyse des émotions, classification de documents, modélisation de sujets, LDA, LSA, Doc2Vec, BERTopic, plongements lexicaux et documentaires, Word2Vec, GloVe.</p>
-<p><strong>AUXILIAIRE D’ENSEIGNEMENT</strong><br><em>Université Concordia, septembre 2017 – avril 2019</em></p>
+<p id="training-fr"><strong>AUXILIAIRE D’ENSEIGNEMENT</strong><br><em>Université Concordia, septembre 2017 – avril 2019</em></p>
 <ul>
 <li>Animé des travaux dirigés en mathématiques discrètes, intelligence artificielle, systèmes intelligents et recherche d’information.</li>
 <li><em>Accompagnement des étudiants</em> – Apporté une aide individuelle et collective durant les séances de travaux dirigés.</li>
@@ -215,7 +209,7 @@ Thesis – <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vec
 <li><em>Organisation des cours</em> – Pris en charge jusqu’à trois groupes par trimestre, avec plusieurs responsabilités simultanées.</li>
 <li><em>Collaboration pédagogique</em> – Aidé les professeurs à prendre des décisions sur l’organisation des cours et les approches pédagogiques.</li>
 </ul>
-<p><strong>DÉVELOPPEUSE WEB / CONCEPTION NUMÉRIQUE</strong><br><em>Poplify / Intuzion Technologies, janvier 2013 – novembre 2014</em></p>
+<p id="development-fr"><strong>DÉVELOPPEUSE WEB / CONCEPTION NUMÉRIQUE</strong><br><em>Poplify / Intuzion Technologies, janvier 2013 – novembre 2014</em></p>
 <ul>
 <li><em>Conception graphique et web</em> – Réalisé des créations graphiques, des supports imprimés, des sites web et des identités visuelles.</li>
 <li><em>Réalisation et accompagnement</em> – Livré plus de 15 projets WordPress, dont des thèmes et des extensions sur mesure, et transmis aux stagiaires les bases des outils de développement.</li>
@@ -226,13 +220,15 @@ Thesis – <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vec
 <li><em>Résolution de problèmes</em> – Répondu à des besoins de conception variés et appris de nouveaux cadres de développement dans des délais serrés.</li>
 </ul>
 <p><strong>Compétences et technologies</strong> · HTML, CSS, SCSS, jQuery, JavaScript, CMS, Ruby, Ruby on Rails, PHP, CodeIgniter.</p>
+
+<p id="community-fr"><strong>SERVICE ET COORDINATION D’ÉVÉNEMENTS</strong><br><em>Bénévolat et événements communautaires</em></p><ul><li>Accueil et animation dans un musée interactif pendant environ deux ans, tenue autonome de stands de livres, traitement des paiements et coordination de la remise d’effets personnels.</li><li>Présentation d’intervenants et soutien au déroulement des rencontres.</li></ul>
+<p id="tutoring-fr"><strong>TUTORAT ET MENTORAT</strong><br><em>Tutorat privé en Inde, par périodes entre 2007 et 2016 · Soutien entre pairs à Concordia</em></p><ul><li>Accompagnement adapté aux difficultés de compréhension et d’organisation des apprenants.</li><li>Soutien à une collègue de maîtrise pour structurer son travail, progresser dans la rédaction et préparer sa présentation.</li></ul>
 <hr>
-<span id="teaching-fr"></span><hr>
 <h3>Formation</h3>
 <p><strong>Maîtrise en informatique avec mémoire</strong>, Université Concordia, Montréal <em>(septembre 2017 – août 2021)</em><br>Mémoire – <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vector Representation of Documents using Word Clusters</a></p>
 <p><strong>Baccalauréat en génie informatique avec distinction</strong>, Panjab University <em>(juillet 2009 – juin 2013)</em></p>
 <hr>
-<h3>Publication</h3>
+<h3 id="publication-fr">Publication</h3>
 <p><strong><a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vector Representation of Documents using Word Clusters</a></strong><br><em>Mémoire de maîtrise · Université Concordia · Août 2021</em></p>
 <p>Pour traiter des données textuelles à l’aide de méthodes statistiques comme l’apprentissage automatique, il est souvent nécessaire de les représenter sous forme de vecteurs. Avec le développement d’Internet, le volume de textes a considérablement augmenté. Une grande partie de ces données n’est pas étiquetée, ce qui rend nécessaire une représentation non supervisée pour les trier et les analyser, sans connaissance préalable des catégories attendues.</p>
 <p>De nombreuses méthodes non supervisées ne tiennent pas compte de la similarité entre les mots, ou pourraient mieux l’exploiter. Ce mémoire présente Word Cluster based Document Embedding (WcDe), une méthode qui représente les documents à partir de groupes de mots. Il compare ses performances à deux niveaux de similarité thématique, général et spécifique. Les expériences montrent que WcDe surpasse les méthodes non supervisées comparées à ces deux niveaux.</p>

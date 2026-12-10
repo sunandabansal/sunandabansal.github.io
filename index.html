@@ -144,6 +144,22 @@ a:focus-visible{outline:2px solid #76502f;outline-offset:4px}
 @media(max-width:650px){.blacktee-cards{grid-template-columns:1fr}.blacktee a.blacktee-card{padding:18px}.section-band{padding:26px 0}.reference-return{bottom:10px;right:10px}}
 @media(prefers-reduced-motion:reduce){.reference-highlight,.blacktee a.blacktee-card{transition:none}}
 @media print{.section-band{box-shadow:none;clip-path:none;background:white;color:black}.blacktee,.reference-return{display:none}}
+
+/* Let the final brand section meet the bottom edge on every screen. */
+main{padding-bottom:0}
+.blacktee{padding:44px 0 32px}
+.blacktee-brand{display:grid;grid-template-columns:180px minmax(0,1fr);gap:30px;align-items:center;margin-bottom:26px}
+.blacktee-brand img{width:180px;height:180px;display:block;object-fit:contain;border-radius:6px}
+.blacktee-brand h3{font-size:28px;margin-bottom:10px}
+.blacktee-brand p{font-size:15px;line-height:1.65;margin:0 0 12px;color:#c5bcb2}
+.blacktee-brand p:last-child{margin-bottom:0}
+.blacktee-brand .brand-credo{color:#ede6dc;font-weight:500}
+.bt-explore-label{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:#b3aaa0;margin:0 0 12px!important}
+.blacktee a.blacktee-card{padding:14px}
+.blacktee-card .bt-project-logo,.blacktee-card .bt-poem-mark{display:none}
+.blacktee-card h4{font-size:15px;margin:0 0 6px}
+.blacktee-card p{font-size:13px;margin-bottom:12px}
+@media(max-width:650px){main{padding-bottom:0}.blacktee-brand{grid-template-columns:1fr;gap:20px}.blacktee-brand img{width:160px;height:160px}.blacktee-cards{gap:10px}.blacktee{padding-bottom:28px}}
 </style>
 </head>
 <body>
@@ -244,7 +260,7 @@ Thesis – <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vec
 <p><strong>Bachelor of Engineering in Computer Science (Hons.),</strong> Panjab University <em>(Jul. 2009 – Jun. 2013)</em></p>
 <section class="publication-note" id="publication-en"><p>Published thesis · <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vector Representation of Documents using Word Clusters</a> · 2021</p></section>
 </section><footer class="blacktee section-band">
-<div class="blacktee-brand"><img src="https://www.blacktee.ninja/logo.jpeg" alt="" width="64" height="64" loading="lazy"><div><h3>BLACK TEE</h3><p>Useful tools, learning experiments and creative things.</p></div></div>
+<div class="blacktee-brand"><a class="brand-logo-link" href="https://www.blacktee.ninja/" aria-label="Black Tee"><img src="https://www.blacktee.ninja/logo.jpeg" alt="Black Tee" width="180" height="180" loading="lazy"></a><div><h3>BLACK TEE</h3><p class="brand-credo">Start with curiosity. Work with care. Keep the freedom to explore.</p><p>Black Tee is the brand I publish my work under — and an expression of how I approach it. I like to understand what is missing, explore a solution and give it form.</p><p>It is my creative space, spanning practical tools, learning experiments and literature. A place to follow ideas I care about, without keeping them within a single category.</p></div></div><p class="bt-explore-label">A few things to explore</p>
 <div class="blacktee-cards">
 <a class="blacktee-card" href="https://www.blacktee.ninja/little-steps.html"><img class="bt-project-logo" src="https://www.blacktee.ninja/little-steps-logo.png" alt="" width="44" height="44" loading="lazy"><h4>little steps.</h4><p>Choose one small target and give it a little time. A gentler way to begin.</p><span>Take a little step ⟶</span></a>
 <a class="blacktee-card" href="https://www.blacktee.ninja/lab.html"><svg class="bt-project-logo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 5h12m-9 0v15L10 37q-3 6 5 6h18q8 0 5-6L27 20V5M16 29h16"/><circle cx="22" cy="35" r="1"/><circle cx="29" cy="38" r="1"/></svg><h4>Science Learning Hub</h4><p>Build an atom, meet the elements and explore chemistry through play.</p><span>Explore the tools ⟶</span></a>
@@ -335,7 +351,7 @@ Thesis – <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vec
 <p><strong>Baccalauréat en génie informatique avec distinction</strong>, Panjab University <em>(juillet 2009 – juin 2013)</em></p>
 <section class="publication-note" id="publication-fr"><p>Mémoire publié · <a href="https://spectrum.library.concordia.ca/id/eprint/988721/">Vector Representation of Documents using Word Clusters</a> · 2021</p></section>
 </section><footer class="blacktee section-band">
-<div class="blacktee-brand"><img src="https://www.blacktee.ninja/logo.jpeg" alt="" width="64" height="64" loading="lazy"><div><h3>BLACK TEE</h3><p>Des outils pratiques, des expériences d’apprentissage et de la création.</p></div></div>
+<div class="blacktee-brand"><a class="brand-logo-link" href="https://www.blacktee.ninja/" aria-label="Black Tee"><img src="https://www.blacktee.ninja/logo.jpeg" alt="Black Tee" width="180" height="180" loading="lazy"></a><div><h3>BLACK TEE</h3><p class="brand-credo">La curiosité comme point de départ. Le soin dans la réalisation. La liberté d’explorer.</p><p>Black Tee est la marque sous laquelle je publie mes créations — et une expression de ma façon de travailler. J’aime comprendre ce qui manque, chercher une solution et lui donner forme.</p><p>C’est mon espace de création, des outils pratiques aux expériences pédagogiques, en passant par la littérature. Un lieu pour suivre les idées qui me tiennent à cœur, sans les limiter à une seule catégorie.</p></div></div><p class="bt-explore-label">Quelques créations à découvrir</p>
 <div class="blacktee-cards">
 <a class="blacktee-card" href="https://www.blacktee.ninja/little-steps.html"><img class="bt-project-logo" src="https://www.blacktee.ninja/little-steps-logo.png" alt="" width="44" height="44" loading="lazy"><h4>little steps.</h4><p>Un petit objectif, un peu de temps : une façon plus douce de commencer.</p><span>Essayer ⟶</span></a>
 <a class="blacktee-card" href="https://www.blacktee.ninja/lab.html"><svg class="bt-project-logo" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 5h12m-9 0v15L10 37q-3 6 5 6h18q8 0 5-6L27 20V5M16 29h16"/><circle cx="22" cy="35" r="1"/><circle cx="29" cy="38" r="1"/></svg><h4>Science Learning Hub</h4><p>Construire un atome, découvrir les éléments et explorer la chimie par le jeu.</p><span>Explorer ⟶</span></a>
